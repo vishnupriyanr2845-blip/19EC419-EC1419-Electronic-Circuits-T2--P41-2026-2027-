@@ -6,7 +6,6 @@
 <img width="650" height="663" alt="image" src="https://github.com/user-attachments/assets/5e89de63-4582-432b-a0b4-96ba5912751c" />
 <img width="598" height="166" alt="image" src="https://github.com/user-attachments/assets/ef02174e-7587-497f-a06e-c379b0563eec" />
 
-
 ## Kicad circuit diagram
 
 <img width="1767" height="1641" alt="image" src="https://github.com/user-attachments/assets/1d7114a7-05c0-4761-b830-186af3b5c5ce" />
